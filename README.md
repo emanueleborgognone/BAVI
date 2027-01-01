@@ -1,8 +1,8 @@
 # BAVI
 
-**Broadcast Audio-Video Inspector.** Find out if your file is good before you deliver it. For Windows.
+**Broadcast Audio-Video Inspector.** Find out if a file is good before it goes on air. For Windows.
 
-BAVI analyzes picture and sound, takes you to the points that need a look and lets you decide. It is made for those who put files on air, and for editors who want to check their own work before delivery.
+BAVI analyzes picture and sound, takes you to the points that need a look and lets you decide. It works from both sides: editors check their own file before delivering it, and those who receive files for broadcast check them before they go on air.
 
 **What it checks**
 
@@ -23,7 +23,7 @@ The interface is currently available in Italian only.
 
 ## The BAVI project
 
-BAVI is an idea by Emanuele Borgognone, director, video engineer and editor. It comes from everyday work in broadcast, and beyond.
+BAVI is an idea by Emanuele Borgognone, director, video engineer and editor. It comes from everyday work and from the wish to offer tools that improve and speed up the workflow.
 
 More at [www.emanueleborgognone.com/bavi](https://www.emanueleborgognone.com/bavi)
 
