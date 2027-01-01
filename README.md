@@ -1,9 +1,7 @@
 # BAVI
 
-Broadcast Audio-Video Inspector: controlla i file video prima della messa in onda o della consegna. Per Windows.
+Broadcast Audio-Video Inspector: checks video files before broadcast or delivery. For Windows.
 
-**Non ancora disponibile.** Uscirà insieme a BAVI Media Player.
+Created by Emanuele Borgognone: [www.emanueleborgognone.com/bavi](https://www.emanueleborgognone.com/bavi)
 
-Ideato da Emanuele Borgognone: [www.emanueleborgognone.com](https://www.emanueleborgognone.com)
-
-© 2027 Emanuele Borgognone. Tutti i diritti riservati.
+© 2027 Emanuele Borgognone. All rights reserved.
